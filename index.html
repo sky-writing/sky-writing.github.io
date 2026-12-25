@@ -894,6 +894,7 @@ function prepFont(){
 S.loop=(S.loop===true||S.loop==='on')?'on':'off';
 let toastT=0;
 function toast(s){const t=$('toast');t.textContent=s;t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('on'),2600);}
+document.getElementById('txt').addEventListener('focus',()=>toast('写什么都行。这些话只留在你自己的手机里，没有人看得到'),{once:true});
 function chips(el,obj,key,after){
   el.innerHTML='';
   for(const id in obj){
